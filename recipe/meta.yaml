@@ -3,7 +3,7 @@
 
 package:
   name: r-tidyjson
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a0de821678deb70c6a7583281153b44733c67db16b847e2cd983f407c69c2b19
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
